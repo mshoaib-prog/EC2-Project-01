@@ -1,0 +1,4 @@
+      1 App1.log:Error Disk full
+      1 App1.log:Error USer Login Failed
+      1 App2.log: Error Memory leak
+      1 App3.log:Error Permission Denied
